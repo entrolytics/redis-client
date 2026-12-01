@@ -41,10 +41,6 @@ pnpm install
 
 pnpm run build
 
-# Run tests (if available)
-
-pnpm test
-
 # Lint the code
 
 pnpm run lint

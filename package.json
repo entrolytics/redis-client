@@ -46,8 +46,7 @@
     "dev": "tsdown --watch",
     "format": "oxfmt --write .",
     "lint": "oxlint . && oxfmt --check .",
-    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --vitest-plugin --fix --fix-suggestions --fix-dangerously .",
-    "test": "vitest run",
+    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --fix --fix-suggestions --fix-dangerously .",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -60,8 +59,7 @@
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "tsdown": "^0.23.7",
-    "typescript": "next",
-    "vitest": "^5.1.2"
+    "typescript": "next"
   },
   "engines": {
     "node": ">=24.22.3"
