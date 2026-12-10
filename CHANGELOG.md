@@ -5,6 +5,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [3.0.5] - 2026-12-10
+
 ### Fixed
 
 - 3.0.4 was never available on npm (the registry refused the upload); this release carries the same changes.
@@ -25,6 +27,7 @@ All notable changes to this project are documented in this file. The format foll
 
 - Built and released with pnpm 12.24.0. No code changes.
 
-[Unreleased]: https://github.com/entrolytics/redis-client/compare/v3.0.4...HEAD
+[Unreleased]: https://github.com/entrolytics/redis-client/compare/v3.0.5...HEAD
+[3.0.5]: https://github.com/entrolytics/redis-client/compare/v3.0.4...v3.0.5
 [3.0.4]: https://github.com/entrolytics/redis-client/compare/v3.0.3...v3.0.4
 [3.0.3]: https://github.com/entrolytics/redis-client/releases/tag/v3.0.3
