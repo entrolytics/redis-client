@@ -9,7 +9,7 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Fixed
 
-- 3.0.4 was never available on npm (the registry refused the upload); this release carries the same changes.
+- Same contents as 3.0.4. npm was still processing the 3.0.4 upload when the release was retried, so this version was published as well; either can be used.
 
 ## [3.0.4] - 2026-12-10
 
